@@ -59,6 +59,14 @@ I'm an **Electrical Engineer with 10+ years of industry experience** in industri
 
 ---
 
+### 🔬 Flagship research project · [safe-rl-building-hvac](https://github.com/farrukhhussai/safe-rl-building-hvac)
+
+**Safe reinforcement learning for building HVAC.** A chiller and battery controller that never breaks an equipment limit (compressor timers, chiller staging, battery SOC), not even while learning. Physics-based 2R2C building model, model-based safety shield, and comparison with a rule-based BMS and MPC.
+
+- **0** equipment-limit violations in 30,000 training days (plain RL: 266,726)
+- **20 %** better than a rule-based BMS on cost plus comfort, with **94 %** less comfort violation
+- Grey-box model fitted to BMS-style data stays accurate in a heat wave (RMSE **0.32 K** vs 1.17 K for a black-box model)
+
 ### ⚡ Featured: Electrical Engineering × AI · [all 10 →](https://github.com/farrukhhussai/electrical-ai-projects)
 
 | Project | What it does | Result |
