@@ -2,11 +2,11 @@
 
 <img src="banner.svg" width="100%" alt="Farrukh Hussain - Electrical Engineer, Industrial Automation, AI &amp; Data Science"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=C8A84B&center=true&vCenter=true&width=640&lines=10%2B+years+in+power+systems%2C+PLC%2FSCADA+%26+MEP+design;MEng+Electrical+%26+Computer+Engineering+%E2%80%94+Windsor%2C+Canada;Applying+Machine+Learning+to+real+engineering+problems;Open+to+opportunities+%E2%80%94+Canada+%C2%B7+UK+%C2%B7+Middle+East+%C2%B7+Remote" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=C8A84B&center=true&vCenter=true&width=640&lines=10%2B+years+in+power+distribution%2C+PLC%2FSCADA+%26+MEP+design;MEng+Electrical+%26+Computer+Engineering+%E2%80%94+University+of+Windsor;Applying+Machine+Learning+to+real+electrical+problems;Open+to+relocation+and+remote+work" alt="Typing SVG" /></a>
 
 <p>
 <a href="https://www.linkedin.com/in/farrukh-hussain-14415647/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://farrukhhussai.github.io/farrukhhussain.github.io/"><img src="https://img.shields.io/badge/Portfolio-c8a84b?style=for-the-badge&logo=googlechrome&logoColor=03090f"/></a>
+<a href="https://farrukhhussai.github.io/"><img src="https://img.shields.io/badge/Portfolio-c8a84b?style=for-the-badge&logo=googlechrome&logoColor=03090f"/></a>
 <a href="mailto:f4farrukhhussain@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.kaggle.com/farrukhhussai"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 </p>
@@ -17,13 +17,14 @@
 
 ### 👨‍💻 About me
 
-I'm an **Electrical Engineer with 10+ years of hands-on experience** in Pakistan's manufacturing, oil & gas and building-services industries, now combining that domain knowledge with **AI and Data Science**.
+I'm an **Electrical Engineer with 10+ years of industry experience** in industrial plants and building services, now combining that field knowledge with **machine learning and data science**.
 
-- ⚡ **6 years MEP electrical consulting** (FND Pvt Ltd): HV/MV/LV distribution, SLDs, protection coordination, cable sizing, BOQs and tender documents for hospitals, schools, factories and high-rise buildings
-- 🏭 **4.5 years Electrical & Instrumentation Engineer** (Ismail Industries, BOPP film plant): Siemens S5/S7 & Allen-Bradley PLCs, SCADA/HMI, DC/AC drives. **Zero unplanned shutdowns** · power factor **0.78 → 0.96**
+- ⚡ **Electrical Engineer (Consultant), FND Private Limited**: MV/LV distribution design, feeder sizing, protection, fault calculations, lighting, fire alarm and BMS interfaces for industrial, institutional, commercial and hospitality projects
+- 🏭 **4.5 years Electrical & Instrumentation Engineer, BOPP film plant (Ismail Group)**: Siemens S5/S7 & Allen-Bradley PLCs, SCADA/HMI, SIMOREG DC drives. **Zero unplanned shutdowns** · plant power factor **0.78 → 0.96**
 - 🎓 **MEng Electrical & Computer Engineering**, University of Windsor, Canada (2025) · **PG Diploma Data Science with AI**, NED University (2022)
-- 🤖 Building ML for **predictive maintenance, power-system diagnostics and design automation**; competing on **Kaggle**
-- 🏛️ PEC registered engineer · 🗣️ English (IELTS CLB 9), Urdu
+- 🔬 Research interest: **safe, data-driven control for building energy systems** (reinforcement learning that respects real equipment limits, physics-informed building models from BMS data)
+- 🤖 16 open-source ML projects below · competing on **Kaggle**
+- 🏛️ PEC registered engineer · IEEE member · 🗣️ English (IELTS, CLB 9), Urdu · 🌍 Open to relocation and remote work
 
 ---
 
@@ -36,6 +37,7 @@ I'm an **Electrical Engineer with 10+ years of hands-on experience** in Pakistan
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLM%20fine--tuning%20(LoRA)-6e40c9?style=flat-square"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
@@ -46,9 +48,10 @@ I'm an **Electrical Engineer with 10+ years of hands-on experience** in Pakistan
 <img src="https://img.shields.io/badge/Allen--Bradley-CC0000?style=flat-square"/>
 <img src="https://img.shields.io/badge/SCADA%20%2F%20HMI-0c1c30?style=flat-square"/>
 <img src="https://img.shields.io/badge/AutoCAD%20Electrical-E51050?style=flat-square&logo=autodesk&logoColor=white"/>
-<img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=flat-square&logo=mathworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Revit%20MEP-186BFF?style=flat-square&logo=autodesk&logoColor=white"/>
 <img src="https://img.shields.io/badge/ETAP-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/HV%2FMV%2FLV%20Design-c8a84b?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/MV%2FLV%20Design-c8a84b?style=flat-square&logoColor=black"/>
 <img src="https://img.shields.io/badge/BMS%20%2F%20MEP-0ea5e9?style=flat-square"/>
 <img src="https://img.shields.io/badge/IEC%2060364%20%C2%B7%2060599-6e40c9?style=flat-square"/>
 </p>
@@ -83,6 +86,23 @@ I'm an **Electrical Engineer with 10+ years of hands-on experience** in Pakistan
 
 ---
 
+### 🏆 Kaggle · [profile →](https://www.kaggle.com/farrukhhussai)
+
+| Competition | Approach | Status |
+|---|---|---|
+| 🧠 Name That LLM (2026) | 18-class authorship attribution of LLM text: fine-tuned **Qwen3 8B with LoRA**, blended with stylometric and TF-IDF features | Public score **0.702** |
+| 🎄 Santa 2026 | Combinatorial optimisation with my own search-based planner | In progress |
+| 🏈 NFL Big Data Bowl | Modelling player tracking data | In progress |
+| 🦴 RSNA Knee Abnormality | Medical image classification with CNNs | Deep learning · computer vision |
+
+### 🔋 Graduate projects (MEng, University of Windsor)
+
+- **Battery fuel gauge** (MATLAB): Coulomb-counting capacity, OCV–SOC modelling, internal resistance, SOC tracking and time-to-shutdown prediction
+- **Single Active Bridge DC–DC converter** (Simulink): EV charging converter, CCM/DCM analysis, comparison with the Dual Active Bridge
+- **Real-time age and gender detection** for connected autonomous vehicles: CNN with live camera demo, 93 % gender and 85 % age accuracy
+
+---
+
 ### 📊 GitHub stats
 
 <div align="center">
@@ -99,7 +119,7 @@ I'm an **Electrical Engineer with 10+ years of hands-on experience** in Pakistan
 - **MEng, Electrical & Computer Engineering**, University of Windsor, Canada (2025)
 - **PG Diploma, Data Science with AI**, NED University of Engineering & Technology, Karachi (2022)
 - **BEng, Electronics Engineering**, Hamdard University, Karachi (2013)
-- DeepLearning.AI: *TensorFlow for AI, ML & DL* · *AI For Everyone* · Google: *Crash Course on Python*
+- DeepLearning.AI: *TensorFlow for AI, ML & DL* · *AI For Everyone* · Google: *Crash Course on Python* · University of London: *Machine Learning for All*
 - SUNY Buffalo: *Electric Power Systems* · CU Boulder: *Introduction to Power Electronics*
 - 🏅 Certificate of Appreciation, **Brückner ServTec GmbH (Germany)**: IPC & DC-drive upgrade, 2015
 
@@ -109,9 +129,9 @@ I'm an **Electrical Engineer with 10+ years of hands-on experience** in Pakistan
 
 ### 🤝 Let's connect
 
-Open to **Electrical / Automation / MEP engineering** and **AI for engineering** roles: Canada · UK · Middle East · Remote
+Open to **Electrical / Automation / MEP engineering** and **AI for engineering** roles, and to **MASc / PhD research** positions.<br/>Open to relocation and remote work · Available immediately
 
-<a href="https://www.linkedin.com/in/farrukh-hussain-14415647/">LinkedIn</a> · <a href="mailto:f4farrukhhussain@gmail.com">f4farrukhhussain@gmail.com</a> · <a href="https://farrukhhussai.github.io/farrukhhussain.github.io/">Portfolio</a>
+<a href="https://www.linkedin.com/in/farrukh-hussain-14415647/">LinkedIn</a> · <a href="mailto:f4farrukhhussain@gmail.com">f4farrukhhussain@gmail.com</a> · <a href="https://farrukhhussai.github.io/">Portfolio</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c8a84b,50:0c1c30,100:03090f&height=100&section=footer" width="100%"/>
 
