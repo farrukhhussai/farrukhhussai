@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" role="img" aria-label="Electrical Engineer · 10+ years in power distribution, PLC/SCADA and MEP design · MEng ECE, University of Windsor">
+  <title>Electrical Engineer · 10+ years in power distribution, PLC/SCADA and MEP design · MEng ECE, University of Windsor</title>
+  <defs>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c8a84b" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f5e0a0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#c8a84b" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="txt">
+      <text x="600" y="26" text-anchor="middle" textLength="1150" lengthAdjust="spacingAndGlyphs"
+            font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Electrical Engineer · 10+ years in power distribution, PLC/SCADA and MEP design · MEng ECE, University of Windsor</text>
+    </clipPath>
+    <style>
+      .t { fill: #1f2328; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; }
+      .g { fill: #a8842a; }
+      .s { fill-opacity: 0; animation: in .7s ease-out forwards; }
+      .s1 { animation-delay: .1s; } .s2 { animation-delay: .7s; } .s3 { animation-delay: 1.3s; }
+      @keyframes in { to { fill-opacity: 1; } }
+      .sweep { animation: sweep 5s ease-in-out 2s infinite; }
+      @keyframes sweep { 0% { transform: translateX(-260px); } 55%, 100% { transform: translateX(1300px); } }
+      .line { fill: #c8a84b; transform-box: fill-box; transform-origin: center; transform: scaleX(0);
+              animation: grow 1.6s ease-out .3s forwards; }
+      @keyframes grow { to { transform: scaleX(1); } }
+      @media (prefers-color-scheme: dark) {
+        .t { fill: #e6edf3; } .g { fill: #e2c068; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .s { fill-opacity: 1; animation: none; } .sweep { animation: none; display: none; }
+        .line { transform: scaleX(1); animation: none; }
+      }
+    </style>
+  </defs>
+  <text class="t" x="600" y="26" text-anchor="middle" textLength="1150" lengthAdjust="spacingAndGlyphs"><tspan class="s s1"><tspan class="g">Electrical Engineer</tspan> · 10+ years in </tspan><tspan class="s s2">power distribution, PLC/SCADA and MEP design</tspan><tspan class="s s3"> · <tspan class="g">MEng ECE</tspan>, University of Windsor</tspan></text>
+  <g clip-path="url(#txt)">
+    <rect class="sweep" x="0" y="0" width="220" height="44" fill="url(#shine)"/>
+  </g>
+  <rect class="line" x="420" y="38" width="360" height="2" rx="1"/>
+</svg>
