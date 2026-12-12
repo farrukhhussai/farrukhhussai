@@ -2,9 +2,6 @@
 
 <img src="banner.svg" width="100%" alt="Farrukh Hussain - Electrical Engineer, Industrial Automation, AI &amp; Data Science"/>
 
-<p><b>Electrical Engineer · 10+ years in power distribution, PLC/SCADA and MEP design · MEng ECE, University of Windsor</b><br/>
-<i>Applying machine learning to real electrical and building-energy problems</i></p>
-
 <p>
 <a href="https://www.linkedin.com/in/farrukh-hussain-14415647/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://farrukhhussai.github.io/"><img src="https://img.shields.io/badge/Portfolio-c8a84b?style=for-the-badge&logo=googlechrome&logoColor=03090f"/></a>
@@ -24,7 +21,7 @@ I'm an **Electrical Engineer with 10+ years of industry experience** in industri
 - 🏭 **4.5 years Electrical & Instrumentation Engineer, BOPP film plant (Ismail Group)**: Siemens S5/S7 & Allen-Bradley PLCs, SCADA/HMI, SIMOREG DC drives. **Zero unplanned shutdowns** · plant power factor **0.78 → 0.96**
 - 🎓 **MEng Electrical & Computer Engineering**, University of Windsor, Canada (2025) · **PG Diploma Data Science with AI**, NED University (2022)
 - 🔬 Research interest: **safe, data-driven control for building energy systems** (reinforcement learning that respects real equipment limits, physics-informed building models from BMS data)
-- 🤖 16 open-source ML projects below · competing on **Kaggle**
+- 🤖 18 open-source projects: a flagship safe-RL research repo, 16 ML projects and a motor fault detector · competing on **Kaggle**
 - 🏛️ PEC registered engineer · IEEE member · 🗣️ English (IELTS, CLB 9), Urdu · 🌍 Open to relocation and remote work
 
 ---

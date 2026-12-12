@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Farrukh Hussain, Electrical Engineer, Industrial Automation, AI and Data Science">
+  <title>Farrukh Hussain - Electrical Engineer · Industrial Automation · AI &amp; Data Science</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#03090f"/>
@@ -10,31 +11,98 @@
       <stop offset="0.6" stop-color="#e2c068"/>
       <stop offset="1" stop-color="#f5e0a0"/>
     </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#c8a84b" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#c8a84b" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="280" rx="18"/></clipPath>
+    <style>
+      .trace { fill: none; stroke: #c8a84b; stroke-opacity: .28; stroke-width: 2; }
+      .pulse { fill: none; stroke: #f5e0a0; stroke-width: 2.6; stroke-linecap: round;
+               stroke-dasharray: 22 400; animation: flow 4s linear infinite; }
+      .p2 { animation-delay: -1.4s; animation-duration: 5s; }
+      .p3 { animation-delay: -2.6s; animation-duration: 3.6s; }
+      @keyframes flow { from { stroke-dashoffset: 422; } to { stroke-dashoffset: 0; } }
+      .node { fill: #c8a84b; animation: node 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .n2 { animation-delay: -1s; } .n3 { animation-delay: -2s; }
+      @keyframes node { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.35); } }
+      .neuron { fill: #38bdf8; animation: fire 2.4s ease-in-out infinite; }
+      .f2 { animation-delay: -.8s; } .f3 { animation-delay: -1.6s; } .f4 { animation-delay: -1.2s; }
+      @keyframes fire { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+      .syn { stroke: #38bdf8; stroke-opacity: .35; stroke-width: 1.5; }
+      .halo { animation: halo 2.4s ease-in-out infinite; }
+      @keyframes halo { 0%,100% { opacity: .2; } 50% { opacity: .9; } }
+      .live { fill: #22c55e; animation: blink 1.6s ease-in-out infinite; }
+      .ring { fill: none; stroke: #22c55e; stroke-width: 2; animation: ring 1.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+      @keyframes ring { 0% { opacity: .8; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+      .cursor { fill: #c8a84b; animation: cur 1.05s steps(1) infinite; }
+      @keyframes cur { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      .sweep { animation: sweep 7s ease-in-out infinite; }
+      @keyframes sweep { 0% { transform: translateX(-500px); } 60%,100% { transform: translateX(1300px); } }
+      .bar { animation: bar 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: left; }
+      @keyframes bar { 0%,100% { transform: scaleX(1); } 50% { transform: scaleX(1.6); } }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .node, .neuron, .halo, .live, .ring, .cursor, .sweep, .bar { animation: none; }
+      }
+    </style>
   </defs>
-  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
-  <!-- circuit traces -->
-  <g fill="none" stroke="#c8a84b" stroke-opacity="0.35" stroke-width="2">
-    <path d="M860 40 H960 V90 H1060 V60 H1150"/>
-    <path d="M940 220 H990 V180 H1090 V200 H1160"/>
-    <path d="M900 130 H1010 V120 H1120"/>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+    <rect class="sweep" x="0" y="0" width="420" height="280" fill="url(#sheen)"/>
+
+    <!-- circuit traces with current pulses -->
+    <path class="trace" d="M840 46 H960 V96 H1060 V66 H1160"/>
+    <path class="trace" d="M900 236 H990 V196 H1090 V216 H1170"/>
+    <path class="trace" d="M880 140 H1010"/>
+    <path class="trace" d="M1110 140 H1180"/>
+    <path class="pulse" d="M840 46 H960 V96 H1060 V66 H1160"/>
+    <path class="pulse p2" d="M900 236 H990 V196 H1090 V216 H1170"/>
+    <path class="pulse p3" d="M880 140 H1010"/>
+
+    <circle class="node" cx="960" cy="96" r="5"/>
+    <circle class="node n2" cx="1060" cy="66" r="5"/>
+    <circle class="node n3" cx="1160" cy="66" r="5"/>
+    <circle class="node n2" cx="990" cy="196" r="5"/>
+    <circle class="node n3" cx="1090" cy="216" r="5"/>
+    <circle class="node" cx="1180" cy="140" r="4"/>
+
+    <!-- neural network -->
+    <g class="syn">
+      <line x1="1010" y1="140" x2="1060" y2="112"/><line x1="1010" y1="140" x2="1060" y2="168"/>
+      <line x1="1060" y1="112" x2="1110" y2="140"/><line x1="1060" y1="168" x2="1110" y2="140"/>
+      <line x1="1060" y1="112" x2="1060" y2="168" stroke-opacity=".18"/>
+    </g>
+    <circle class="halo" cx="1060" cy="112" r="16" fill="url(#glow)"/>
+    <circle class="halo" cx="1060" cy="168" r="16" fill="url(#glow)" style="animation-delay:-1.2s"/>
+    <circle class="neuron" cx="1010" cy="140" r="6"/>
+    <circle class="neuron f2" cx="1060" cy="112" r="6"/>
+    <circle class="neuron f3" cx="1060" cy="168" r="6"/>
+    <circle class="neuron f4" cx="1110" cy="140" r="6"/>
+
+    <!-- text -->
+    <rect class="bar" x="60" y="58" width="56" height="3" fill="url(#gold)"/>
+    <text x="60" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">Farrukh <tspan fill="url(#gold)">Hussain</tspan></text>
+    <text x="62" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#dde4f0">ELECTRICAL ENGINEER  ·  INDUSTRIAL AUTOMATION  ·  AI &amp; DATA SCIENCE</text>
+    <text x="62" y="198" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8fa3b8">10+ years  ·  Power Systems  ·  PLC/SCADA  ·  MEP Design  ·  MEng ECE, University of Windsor</text>
+    <text x="62" y="232" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#c8a84b">&gt; applying machine learning to energy systems</text>
+    <rect class="cursor" x="478" y="220" width="9" height="16"/>
+
+    <!-- live status -->
+    <g transform="translate(62 256)">
+      <circle class="ring" cx="0" cy="0" r="5"/>
+      <circle class="live" cx="0" cy="0" r="5"/>
+      <text x="14" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b9f6ca">Open to work  ·  relocation &amp; remote</text>
+    </g>
   </g>
-  <g fill="#c8a84b" fill-opacity="0.8">
-    <circle cx="960" cy="90" r="5"/><circle cx="1060" cy="60" r="5"/><circle cx="1150" cy="60" r="5"/>
-    <circle cx="990" cy="180" r="5"/><circle cx="1090" cy="200" r="5"/><circle cx="1120" cy="120" r="5"/>
-  </g>
-  <!-- neural net nodes -->
-  <g stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="1.5">
-    <line x1="1010" y1="120" x2="1060" y2="95"/><line x1="1010" y1="120" x2="1060" y2="145"/>
-    <line x1="1060" y1="95" x2="1110" y2="120"/><line x1="1060" y1="145" x2="1110" y2="120"/>
-  </g>
-  <g fill="#38bdf8"><circle cx="1060" cy="95" r="6"/><circle cx="1060" cy="145" r="6"/><circle cx="1010" cy="120" r="6"/></g>
-  <!-- text -->
-  <rect x="60" y="62" width="56" height="3" fill="url(#gold)"/>
-  <text x="60" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">Farrukh <tspan fill="url(#gold)">Hussain</tspan></text>
-  <text x="62" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#dde4f0">ELECTRICAL ENGINEER  ·  INDUSTRIAL AUTOMATION  ·  AI &amp; DATA SCIENCE</text>
-  <text x="62" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#8fa3b8">10+ years · Power Systems · PLC/SCADA · MEP Design  |  MEng ECE, University of Windsor</text>
 </svg>
