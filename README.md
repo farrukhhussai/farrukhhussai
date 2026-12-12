@@ -2,7 +2,8 @@
 
 <img src="banner.svg" width="100%" alt="Farrukh Hussain - Electrical Engineer, Industrial Automation, AI &amp; Data Science"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=C8A84B&center=true&vCenter=true&width=640&lines=10%2B+years+in+power+distribution%2C+PLC%2FSCADA+%26+MEP+design;MEng+Electrical+%26+Computer+Engineering+%E2%80%94+University+of+Windsor;Applying+Machine+Learning+to+real+electrical+problems;Open+to+relocation+and+remote+work" alt="Typing SVG" /></a>
+<p><b>Electrical Engineer · 10+ years in power distribution, PLC/SCADA and MEP design · MEng ECE, University of Windsor</b><br/>
+<i>Applying machine learning to real electrical and building-energy problems</i></p>
 
 <p>
 <a href="https://www.linkedin.com/in/farrukh-hussain-14415647/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -100,17 +101,6 @@ I'm an **Electrical Engineer with 10+ years of industry experience** in industri
 - **Battery fuel gauge** (MATLAB): Coulomb-counting capacity, OCV–SOC modelling, internal resistance, SOC tracking and time-to-shutdown prediction
 - **Single Active Bridge DC–DC converter** (Simulink): EV charging converter, CCM/DCM analysis, comparison with the Dual Active Bridge
 - **Real-time age and gender detection** for connected autonomous vehicles: CNN with live camera demo, 93 % gender and 85 % age accuracy
-
----
-
-### 📊 GitHub stats
-
-<div align="center">
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=farrukhhussai&theme=github_dark"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=farrukhhussai&theme=github_dark"/>
-<br/>
-<img src="https://streak-stats.demolab.com?user=farrukhhussai&hide_border=true&background=03090f&ring=c8a84b&fire=0ea5e9&currStreakLabel=c8a84b&sideLabels=dde4f0&currStreakNum=ffffff&sideNums=ffffff&dates=506070"/>
-</div>
 
 ---
 
