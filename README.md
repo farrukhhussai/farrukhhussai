@@ -21,7 +21,12 @@
 
 I'm an **Electrical Engineer with 10+ years of industry experience** in industrial plants and building services, now combining that field knowledge with **machine learning and data science**.
 
-<img src="assets/about.svg" width="100%" alt="About me: Electrical Engineer (Consultant) at FND Private Limited; E&amp;I Engineer at Ismail Group BOPP film plant for 4.5 years (zero unplanned shutdowns, power factor 0.78 to 0.96); MEng ECE, University of Windsor (2025); PG Diploma Data Science with AI, NED (2022); research in safe, data-driven building energy control; 18 open-source projects; PEC registered, IEEE member, English CLB 9, open to relocation and remote work"/>
+- <img src="assets/icons/bolt.svg" width="24" align="top" alt=""/> **Electrical Engineer (Consultant), FND Private Limited**: MV/LV distribution design, feeder sizing, protection, fault calculations, lighting, fire alarm and BMS interfaces for industrial, institutional, commercial and hospitality projects
+- <img src="assets/icons/plant.svg" width="24" align="top" alt=""/> **4.5 years Electrical & Instrumentation Engineer, BOPP film plant (Ismail Group)**: Siemens S5/S7 & Allen-Bradley PLCs, SCADA/HMI, SIMOREG DC drives. **Zero unplanned shutdowns** · plant power factor **0.78 → 0.96**
+- <img src="assets/icons/cap.svg" width="24" align="top" alt=""/> **MEng Electrical & Computer Engineering**, University of Windsor, Canada (2025) · **PG Diploma Data Science with AI**, NED University (2022)
+- <img src="assets/icons/atom.svg" width="24" align="top" alt=""/> Research interest: **safe, data-driven control for building energy systems** (reinforcement learning that respects real equipment limits, physics-informed building models from BMS data)
+- <img src="assets/icons/code.svg" width="24" align="top" alt=""/> 18 open-source projects: a flagship safe-RL research repo, 16 ML projects and a motor fault detector · competing on **Kaggle**
+- <img src="assets/icons/badge.svg" width="24" align="top" alt=""/> PEC registered engineer · IEEE member · English (IELTS, CLB 9), Urdu · Open to relocation and remote work
 
 ---
 
@@ -29,28 +34,31 @@ I'm an **Electrical Engineer with 10+ years of industry experience** in industri
 
 **AI / Data Science**
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,opencv&theme=dark"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLM%20fine--tuning%20(LoRA)-6e40c9?style=flat-square"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="assets/chips/python.svg" height="40" alt="Python"/>
+<img src="assets/chips/tensorflow.svg" height="40" alt="TensorFlow"/>
+<img src="assets/chips/scikit-learn.svg" height="40" alt="scikit-learn"/>
+<img src="assets/chips/opencv.svg" height="40" alt="OpenCV"/>
+<img src="assets/chips/pandas.svg" height="40" alt="Pandas"/>
+<img src="assets/chips/numpy.svg" height="40" alt="NumPy"/>
+<img src="assets/chips/power-bi.svg" height="40" alt="Power BI"/>
+<img src="assets/chips/sql.svg" height="40" alt="SQL"/>
+<img src="assets/chips/llm-lora.svg" height="40" alt="LLM fine-tuning (LoRA)"/>
+<img src="assets/chips/jupyter.svg" height="40" alt="Jupyter"/>
+<img src="assets/chips/git.svg" height="40" alt="Git"/>
 </p>
 
 **Electrical & Automation**
 <p>
-<img src="https://img.shields.io/badge/Siemens%20S7%20PLC-009999?style=flat-square&logo=siemens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Allen--Bradley-CC0000?style=flat-square"/>
-<img src="https://img.shields.io/badge/SCADA%20%2F%20HMI-0c1c30?style=flat-square"/>
-<img src="https://img.shields.io/badge/AutoCAD%20Electrical-E51050?style=flat-square&logo=autodesk&logoColor=white"/>
-<img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=flat-square&logo=mathworks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Revit%20MEP-186BFF?style=flat-square&logo=autodesk&logoColor=white"/>
-<img src="https://img.shields.io/badge/ETAP-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/MV%2FLV%20Design-c8a84b?style=flat-square&logoColor=black"/>
-<img src="https://img.shields.io/badge/BMS%20%2F%20MEP-0ea5e9?style=flat-square"/>
-<img src="https://img.shields.io/badge/IEC%2060364%20%C2%B7%2060599-6e40c9?style=flat-square"/>
+<img src="assets/chips/siemens-s7.svg" height="40" alt="Siemens S7 PLC"/>
+<img src="assets/chips/allen-bradley.svg" height="40" alt="Allen-Bradley"/>
+<img src="assets/chips/scada-hmi.svg" height="40" alt="SCADA / HMI"/>
+<img src="assets/chips/autocad-electrical.svg" height="40" alt="AutoCAD Electrical"/>
+<img src="assets/chips/matlab-simulink.svg" height="40" alt="MATLAB / Simulink"/>
+<img src="assets/chips/revit-mep.svg" height="40" alt="Revit MEP"/>
+<img src="assets/chips/etap.svg" height="40" alt="ETAP"/>
+<img src="assets/chips/mv-lv-design.svg" height="40" alt="MV/LV Design"/>
+<img src="assets/chips/bms-mep.svg" height="40" alt="BMS / MEP"/>
+<img src="assets/chips/iec.svg" height="40" alt="IEC 60364 · 60599"/>
 </p>
 
 ---

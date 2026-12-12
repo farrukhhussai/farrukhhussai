@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-32 -32 64 64" role="img" aria-label="plant">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecd082"/><stop offset="1" stop-color="#b8952f"/></linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".3"/></filter>
+  </defs>
+  <g filter="url(#s)"><rect x="-27" y="-23" width="54" height="54" rx="13" fill="#8a6d1e"/><rect x="-27" y="-28" width="54" height="54" rx="13" fill="url(#g)"/></g>
+  <rect x="-24" y="-26" width="48" height="20" rx="9" fill="#fff" fill-opacity=".38"/>
+  <g transform="translate(0 -2)"><path d="M-11 11V-2l6-4v4l6-4v4l6-4V-11h4v22z" fill="#0c1c30"/></g>
+</svg>
