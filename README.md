@@ -2,8 +2,9 @@
 
 <img src="banner.svg" width="100%" alt="Farrukh Hussain - Electrical Engineer, Industrial Automation, AI &amp; Data Science"/>
 
-<p><b>Electrical Engineer · 10+ years in power distribution, PLC/SCADA and MEP design · MEng ECE, University of Windsor</b><br/>
-<i>Applying machine learning to real electrical and building-energy problems</i></p>
+<img src="tagline.svg" width="100%" alt="Electrical Engineer · 10+ years in power distribution, PLC/SCADA and MEP design · MEng ECE, University of Windsor"/>
+
+<p><i>Applying machine learning to real electrical and building-energy problems</i></p>
 
 <p>
 <a href="https://www.linkedin.com/in/farrukh-hussain-14415647/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
