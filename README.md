@@ -7,10 +7,10 @@
 <p><i>Applying machine learning to real electrical and building-energy problems</i></p>
 
 <p>
-<a href="https://www.linkedin.com/in/farrukh-hussain-14415647/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://farrukhhussai.github.io/"><img src="https://img.shields.io/badge/Portfolio-c8a84b?style=for-the-badge&logo=googlechrome&logoColor=03090f"/></a>
-<a href="mailto:f4farrukhhussain@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.kaggle.com/farrukhhussai"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/farrukh-hussain-14415647/"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
+<a href="https://farrukhhussai.github.io/"><img src="assets/btn-portfolio.svg" height="56" alt="Portfolio"/></a>
+<a href="mailto:f4farrukhhussain@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email"/></a>
+<a href="https://www.kaggle.com/farrukhhussai"><img src="assets/btn-kaggle.svg" height="56" alt="Kaggle"/></a>
 </p>
 
 </div>
@@ -21,12 +21,7 @@
 
 I'm an **Electrical Engineer with 10+ years of industry experience** in industrial plants and building services, now combining that field knowledge with **machine learning and data science**.
 
-- ⚡ **Electrical Engineer (Consultant), FND Private Limited**: MV/LV distribution design, feeder sizing, protection, fault calculations, lighting, fire alarm and BMS interfaces for industrial, institutional, commercial and hospitality projects
-- 🏭 **4.5 years Electrical & Instrumentation Engineer, BOPP film plant (Ismail Group)**: Siemens S5/S7 & Allen-Bradley PLCs, SCADA/HMI, SIMOREG DC drives. **Zero unplanned shutdowns** · plant power factor **0.78 → 0.96**
-- 🎓 **MEng Electrical & Computer Engineering**, University of Windsor, Canada (2025) · **PG Diploma Data Science with AI**, NED University (2022)
-- 🔬 Research interest: **safe, data-driven control for building energy systems** (reinforcement learning that respects real equipment limits, physics-informed building models from BMS data)
-- 🤖 18 open-source projects: a flagship safe-RL research repo, 16 ML projects and a motor fault detector · competing on **Kaggle**
-- 🏛️ PEC registered engineer · IEEE member · 🗣️ English (IELTS, CLB 9), Urdu · 🌍 Open to relocation and remote work
+<img src="assets/about.svg" width="100%" alt="About me: Electrical Engineer (Consultant) at FND Private Limited; E&amp;I Engineer at Ismail Group BOPP film plant for 4.5 years (zero unplanned shutdowns, power factor 0.78 to 0.96); MEng ECE, University of Windsor (2025); PG Diploma Data Science with AI, NED (2022); research in safe, data-driven building energy control; 18 open-source projects; PEC registered, IEEE member, English CLB 9, open to relocation and remote work"/>
 
 ---
 
