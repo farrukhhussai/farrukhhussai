@@ -7,7 +7,7 @@
 <p><i>Applying machine learning to real electrical and building-energy problems</i></p>
 
 <p>
-<a href="https://www.linkedin.com/in/farrukh-hussain-14415647/"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/farrukh-hussain-eng/"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
 <a href="https://farrukhhussai.github.io/"><img src="assets/btn-portfolio.svg" height="56" alt="Portfolio"/></a>
 <a href="mailto:f4farrukhhussain@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email"/></a>
 <a href="https://www.kaggle.com/farrukhhussai"><img src="assets/btn-kaggle.svg" height="56" alt="Kaggle"/></a>
@@ -133,7 +133,7 @@ I'm an **Electrical Engineer with 10+ years of industry experience** in industri
 
 Open to **Electrical / Automation / MEP engineering** and **AI for engineering** roles, and to **MASc / PhD research** positions.<br/>Open to relocation and remote work · Available immediately
 
-<a href="https://www.linkedin.com/in/farrukh-hussain-14415647/">LinkedIn</a> · <a href="mailto:f4farrukhhussain@gmail.com">f4farrukhhussain@gmail.com</a> · <a href="https://farrukhhussai.github.io/">Portfolio</a>
+<a href="https://www.linkedin.com/in/farrukh-hussain-eng/">LinkedIn</a> · <a href="mailto:f4farrukhhussain@gmail.com">f4farrukhhussain@gmail.com</a> · <a href="https://farrukhhussai.github.io/">Portfolio</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c8a84b,50:0c1c30,100:03090f&height=100&section=footer" width="100%"/>
 
